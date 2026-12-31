@@ -1,0 +1,5 @@
+{
+   "files.autoSave": "onFocusChange",
+   "chat.sendElementsToChat.enabled": false,
+   "workbench.startupEditor": "none"
+}
